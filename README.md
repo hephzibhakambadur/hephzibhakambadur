@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Hephzibha Kambadur 👋
 
-<!--
-**hephzibhakambadur/hephzibhakambadur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with hands-on experience in SQL, Excel, Power BI, and Python.
 
-Here are some ideas to get you started:
+I enjoy transforming raw data into meaningful business insights through analytics, visualization, and dashboard development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+* Customer Churn Intelligence System
+* Telecom Churn Analysis Dashboard
+* Sales & Marketing Analytics
+* Customer Segmentation Analysis
+
+## 💻 Tech Stack
+
+* SQL
+* Python
+* Power BI
+* Excel
+* Pandas
+* NumPy
+* Scikit-learn
+
+## 📊 Areas of Interest
+
+* Data Analytics
+* Business Intelligence
+* Dashboard Development
+* Predictive Analytics
+* Customer Analytics
+
+## 🌱 Currently Learning
+
+* Advanced Power BI
+* DAX Optimization
+* Machine Learning Fundamentals
+
+## 📫 Connect With Me
+
+* LinkedIn: www.linkedin.com/in/hephzibha-kambadur-90203140a
+* Email: [hephzibhakambadur@gmail.com](mailto:hephzibhakambadur@gmail.com)
